@@ -1,11 +1,11 @@
 [
     {
         "code": "temp_current",
-        "value": 253
+        "value": 279
     },
     {
         "code": "humidity_value",
-        "value": 46
+        "value": 56
     },
     {
         "code": "battery_percentage",
@@ -33,11 +33,11 @@
     },
     {
         "code": "temp_current_external",
-        "value": 244
+        "value": 259
     },
     {
         "code": "humidity_outdoor",
-        "value": 78
+        "value": 57
     },
     {
         "code": "temp_current_external_1",
@@ -65,11 +65,11 @@
     },
     {
         "code": "atmospheric_pressture",
-        "value": 1014
+        "value": 1013
     },
     {
         "code": "pressure_drop",
-        "value": 1014
+        "value": 1013
     },
     {
         "code": "windspeed_avg",
@@ -97,15 +97,15 @@
     },
     {
         "code": "dew_point_temp",
-        "value": 202
+        "value": 167
     },
     {
         "code": "feellike_temp",
-        "value": 281
+        "value": 288
     },
     {
         "code": "heat_index",
-        "value": 244
+        "value": 259
     },
     {
         "code": "windchill_index",
